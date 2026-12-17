@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "V92 Bot",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "V92_Bot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "V92Smp.aternos.me",
+    "port": 33009,
     "version": "",
     "try-creative": false
   },
